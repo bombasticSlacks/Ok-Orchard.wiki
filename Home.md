@@ -21,6 +21,7 @@ classDiagram
         Attraction attraction 
         ! int unlock_cost
         ! bool unlocked
+        ! bool built
     }
 
     class Attraction{
@@ -34,6 +35,7 @@ classDiagram
         Vector2 movement_target_position
         bool idle
         NavigationAgent2D navigation_agent
+        array[Plot] attractions 
         enum Mood
         _ready()
         actor_setup()
